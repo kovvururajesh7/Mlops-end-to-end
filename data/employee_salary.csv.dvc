@@ -1,0 +1,5 @@
+outs:
+- md5: e6da10884c2295b9c4ead6312e0a6714
+  size: 10988
+  hash: md5
+  path: employee_salary.csv

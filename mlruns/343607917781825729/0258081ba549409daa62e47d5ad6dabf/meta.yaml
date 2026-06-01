@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/rajeshkovvuru/Documents/Mlops-end/Mlops-end-to-end/mlruns/343607917781825729/0258081ba549409daa62e47d5ad6dabf/artifacts
+end_time: 1780312249387
+entry_point_name: ''
+experiment_id: '343607917781825729'
+lifecycle_stage: active
+run_id: 0258081ba549409daa62e47d5ad6dabf
+run_name: polite-auk-297
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780312247714
+status: 3
+tags: []
+user_id: rajeshkovvuru

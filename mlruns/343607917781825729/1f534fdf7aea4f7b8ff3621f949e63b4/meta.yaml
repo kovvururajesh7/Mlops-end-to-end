@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/rajeshkovvuru/Documents/Mlops-end/Mlops-end-to-end/mlruns/343607917781825729/1f534fdf7aea4f7b8ff3621f949e63b4/artifacts
+end_time: 1780311903652
+entry_point_name: ''
+experiment_id: '343607917781825729'
+lifecycle_stage: active
+run_id: 1f534fdf7aea4f7b8ff3621f949e63b4
+run_name: defiant-moose-668
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780311901850
+status: 3
+tags: []
+user_id: rajeshkovvuru

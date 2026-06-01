@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: mlops-end-deployment
+
+spec:
+  replicas: 3
+
+  selector:
+    matchLabels:
+      app: mlops-end
+
+  template:
+    metadata:
+      labels:
+        app: mlops-end
+
+    spec:
+      containers:
+      - name: mlops-end
+
+        image: rajeshkovvuru/mlops-end:v1
+
+        ports:
+        - containerPort: 8000

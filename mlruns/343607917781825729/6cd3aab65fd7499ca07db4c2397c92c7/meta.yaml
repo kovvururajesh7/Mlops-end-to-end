@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/rajeshkovvuru/Documents/Mlops-end/Mlops-end-to-end/mlruns/343607917781825729/6cd3aab65fd7499ca07db4c2397c92c7/artifacts
+end_time: 1780312150984
+entry_point_name: ''
+experiment_id: '343607917781825729'
+lifecycle_stage: active
+run_id: 6cd3aab65fd7499ca07db4c2397c92c7
+run_name: defiant-stork-84
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780312149278
+status: 3
+tags: []
+user_id: rajeshkovvuru

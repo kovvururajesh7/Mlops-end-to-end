@@ -1,0 +1,31 @@
+stages:
+
+  preprocess:
+    cmd: python src/preprocessing.py
+    deps:
+      - src/preprocessing.py
+      - data/employee_salary.csv
+    outs:
+      - processed_data/X_train.pkl
+      - processed_data/X_test.pkl
+      - processed_data/y_train.pkl
+      - processed_data/y_test.pkl
+
+  train:
+    cmd: python src/train.py
+    deps:
+      - src/train.py
+      - processed_data/X_train.pkl
+      - processed_data/y_train.pkl
+    outs:
+      - models/model.pkl
+
+  evaluate:
+    cmd: python src/evaluate.py
+    deps:
+      - src/evaluate.py
+      - models/model.pkl
+      - processed_data/X_test.pkl
+      - processed_data/y_test.pkl
+    metrics:
+      - metrics.json

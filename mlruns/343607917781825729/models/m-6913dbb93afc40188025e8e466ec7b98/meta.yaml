@@ -1,0 +1,10 @@
+artifact_location: file:///Users/rajeshkovvuru/Documents/Mlops-end/Mlops-end-to-end/mlruns/343607917781825729/models/m-6913dbb93afc40188025e8e466ec7b98/artifacts
+creation_timestamp: 1780312149366
+experiment_id: '343607917781825729'
+last_updated_timestamp: 1780312150982
+model_id: m-6913dbb93afc40188025e8e466ec7b98
+model_type: null
+name: model
+source_run_id: 6cd3aab65fd7499ca07db4c2397c92c7
+status: 2
+status_message: null
